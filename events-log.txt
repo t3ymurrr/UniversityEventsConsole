@@ -1,0 +1,8 @@
+2026-11-28 09:16 | Add Event | Error: Tarix formatı yanlışdır.
+2026-11-28 09:17 | List Events | Success
+2026-11-28 09:17 | Add Event | Error: Tədbirin tarixi keçmiş tarix ola bilməz.
+2026-11-28 09:17 | List Events | Success
+2026-11-28 09:17 | List Events | Success
+2026-11-28 09:17 | Add Event | Success
+2026-11-28 09:17 | List Events | Success
+2026-11-28 09:18 | Find Event | Success
